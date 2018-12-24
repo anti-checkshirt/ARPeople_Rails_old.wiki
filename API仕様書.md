@@ -1,0 +1,234 @@
+# ユーザー
+
+## `POST` api/v1/new
+
+### 新規登録
+
+
+
+#### Parameter
+
+|   Key    |     Value      |
+| :------: | :------------: |
+|   name   |      名前      |
+|  email   | メールアドレス |
+| password |   パスワード   |
+
+
+
+#### Response
+
+```
+{
+    "github_id" = tomoki69386;
+    "twitter_id" = "tomoki_sun";
+    "age" = 12;
+    "email" = "aaaaa@example.com";
+    "id" = 2;
+    "uuid" = "iwioefwfooewfofeo"
+    name = "tomoki";
+    "password_digest" = abc123abc;
+    "user_image_url" = "domain.net/public/iwioefwfooewfofeo/wjeojfeo.jpg";
+}
+```
+
+
+
+## `POST` api/v1/login
+
+### AccessTokenゲット
+
+
+
+#### Parameter
+
+|   Key    |     Value      |
+| :------: | :------------: |
+|  email   | メールアドレス |
+| password |   パスワード   |
+
+
+
+#### Response
+
+```
+{
+    "Authorization": "agigehwahofjew"
+}
+```
+
+
+
+## `GET` api/v1/user
+
+### ユーザ情報を取得
+
+
+
+#### Header
+
+|      Key      |      Value       |
+| :-----------: | :--------------: |
+| Authorization | アクセストークン |
+
+
+
+#### Response
+
+```
+{
+    "github_id" = tomoki69386;
+    "twitter_id" = "tomoki_sun";
+    "age" = 12;
+    "email" = "aaaaa@example.com";
+    "id" = 2;
+    "uuid" = "iwioefwfooewfofeo"
+    name = "tomoki";
+    "password_digest" = abc123abc;
+    "user_image_url" = "domain.net/public/iwioefwfooewfofeo/wjeojfeo.jpg";
+}
+```
+
+
+
+## `PUT` api/v1/user
+
+### ユーザー情報を変更する
+
+
+
+#### Header
+
+|      Key      |      Value       |
+| :-----------: | :--------------: |
+| Authorization | アクセストークン |
+
+
+
+#### Parameter
+
+|    Key    |     Value      |
+| :-------: | :------------: |
+|   name    |      名前      |
+|   email   | メールアドレス |
+| password  |   パスワード   |
+|    age    |    生年月日    |
+| twitterID |   TwitterID    |
+| githubID  |    GithubID    |
+
+
+
+#### Response
+
+```
+{
+    "message": "OK"
+}
+```
+
+
+
+## `POST` api/v1/user_image
+
+### ユーザーのプロフィール画像を設定する
+
+
+
+#### Header
+
+|      Key      |      Value       |
+| :-----------: | :--------------: |
+| Authorization | アクセストークン |
+
+
+
+#### Parameter
+
+|  Key  | Value |
+| :---: | :---: |
+| Image | 画像  |
+
+
+
+#### Response
+
+```
+{
+    "message": "OK"
+}
+```
+
+
+
+# FaceSearch
+
+## `POST` api/v1/images
+
+### 画像の登録
+
+
+
+#### Header
+
+|      Key      |      Value       |
+| :-----------: | :--------------: |
+| Authorization | アクセストークン |
+
+
+
+#### Parameter
+
+|   Key   |  Value   |
+| :-----: | :------: |
+| image1  | 画像.jpg |
+| Image10 | 画像.jpg |
+
+
+
+#### Response
+
+```
+{
+    "message": "OK"
+}
+```
+
+
+
+## `POST` api/v1/search
+
+### 顔写真からユーザーの検索
+
+
+
+#### Header
+
+|      Key      |      Value       |
+| :-----------: | :--------------: |
+| Authorization | アクセストークン |
+
+
+
+#### Parameter
+
+|  Key  |  Value   |
+| :---: | :------: |
+| Image | 画像.jpg |
+
+
+
+#### Response
+
+```
+{
+    "github_id" = tomoki69386;
+    "twitter_id" = "tomoki_sun";
+    "age" = 12;
+    "email" = "aaaaa@example.com";
+    "id" = 2;
+    "uuid" = "iwioefwfooewfofeo"
+    name = "tomoki";
+    "password_digest" = abc123abc;
+    "user_image_url" = "domain.net/public/iwioefwfooewfofeo/wjeojfeo.jpg";
+}
+```
