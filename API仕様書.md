@@ -1,6 +1,6 @@
 # ユーザー
 
-## `POST` api/v1/new
+## `POST` api/v1/register
 
 ### 新規登録
 
