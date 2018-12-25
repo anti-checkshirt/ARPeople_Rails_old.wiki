@@ -53,16 +53,7 @@
 
 ```
 {
-    "Authorization": "agigehwahofjew";
-    "github_id" = tomoki69386;
-    "twitter_id" = "tomoki_sun";
-    "age" = 12;
-    "email" = "aaaaa@example.com";
-    "id" = 2;
-    "uuid" = "iwioefwfooewfofeo"
-    name = "tomoki";
-    "password_digest" = abc123abc;
-    "user_image_url" = "domain.net/public/iwioefwfooewfofeo/wjeojfeo.jpg";
+    "Authorization": "agigehwahofjew"
 }
 ```
 
