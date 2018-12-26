@@ -111,10 +111,9 @@
 | :-------: | :------------: |
 |   name    |      名前      |
 |   email   | メールアドレス |
-| password  |   パスワード   |
 |    age    |    生年月日    |
 | twitterID |   TwitterID    |
-| githubID  |    GithubID    |
+| githubID  |    GitHubID    |
 
 
 
@@ -122,7 +121,19 @@
 
 ```
 {
-    "message": "OK"
+    "access_token" = eieieiieieieieieieiie;
+    age = 100;
+    "created_at" = "2018-12-25T07:24:59.667Z";
+    email = "tomoki@g.com";
+    "github_id" = tomoki69386;
+    id = 2;
+    name = "\U30c6\U30b9\U30c8User";
+    "password_digest" = TomokiTomoki;
+    "person_id" = "<null>";
+    "twitter_id" = "tomoki_sun";
+    "updated_at" = "2018-12-26T07:14:41.322Z";
+    "user_image_url" = "";
+    uuid = "aaaaaaaaaaaaaaaaaaallllllllllllwwwwwwwwwiiie";
 }
 ```
 
