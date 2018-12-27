@@ -59,7 +59,7 @@
 
 
 
-## `GET` api/v1/user
+## `POST` api/v1/user
 
 ### ユーザ情報を取得
 
